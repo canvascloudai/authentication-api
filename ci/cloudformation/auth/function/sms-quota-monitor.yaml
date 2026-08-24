@@ -10,7 +10,7 @@ Resources:
       CodeUri: ./frontend-api/build/distributions/frontend-api.zip
       Handler: uk.gov.di.authentication.frontendapi.lambda.SmsQuotaMonitorHandler::handleRequest
       Timeout: 300
-      MemorySize: 512
+      MemorySize: 1024
       Environment:
         Variables:
           ENVIRONMENT: !Sub
